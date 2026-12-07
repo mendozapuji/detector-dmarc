@@ -1,0 +1,8 @@
+# Versión de aprendizaje y documento de trabajo: se quedan en local
+simulacion.py
+documento_psavc.docx
+
+# Archivos que genera Python
+__pycache__/
+*.pyc
+.venv/
